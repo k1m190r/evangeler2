@@ -2406,5 +2406,12 @@
         "description": "20% Commission For 1 Year",
         "website": "https://wave.video",
         "keywords": "Video"
-    }
+    },
+  {
+    "brand": "Tour-drivers.com Affiliate Program",
+    "imageUrl": "https://tour-drivers.com/wp-content/plugins/roamly-marketplace/assets/pdf/tourdrivers-logo.png",
+    "description": "Earn 5% commission on eligible completed scheduled private-driver bookings. Travel creators, bloggers and affiliate marketers can apply for free. Create campaign links and QR codes, track visits, bookings and earnings, and receive attribution within a 30-day referral window. Membership is subject to team review and approval.",
+    "website": "https://tour-drivers.com/affiliate-program/",
+    "keywords": "Travel"
+  }
 ]
